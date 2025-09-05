@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGPU Простий Обчислювальний Шейдер</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 1em;
+            background-color: #f0f0f0;
+        }
+
+        #status {
+            margin-top: 1em;
+            font-style: italic;
+        }
+
+        #error-message {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<h1>WebGPU: Обчислення на GPU</h1>
+<p>Цей приклад використовує обчислювальний шейдер для множення елементів масиву на 2.0.</p>
+<p>Відкрийте консоль розробника (F12), щоб побачити вхідні та вихідні дані.</p>
+<div id="status">Ініціалізація WebGPU...</div>
+<div id="error-message"></div>
+
+<script type="module" src="compute.js"></script>
+</body>
+</html>

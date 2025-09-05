@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGL 2 + GLSL: Простий Трикутник (Окремі файли)</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-color: #000;
+            font-family: sans-serif;
+        }
+
+        canvas {
+            display: block;
+            width: 100vw;
+            height: 100vh;
+        }
+
+        #info {
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            color: #eee;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 5px 10px;
+            border-radius: 3px;
+        }
+
+        #error-message {
+            display: none;
+            color: red;
+            padding: 10px;
+            position: fixed;
+            top: 40px;
+            left: 10px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid red;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+<canvas id="webgl-canvas"></canvas>
+<div id="info">Завантаження...</div>
+<div id="error-message"></div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
